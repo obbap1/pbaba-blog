@@ -5,6 +5,8 @@
     <Subscribe />
     <div class="footer">
       <div class="footer-links">
+        <g-link to="/talks/" class="footer-talks">Talks</g-link>
+        <span class="footer-divider" aria-hidden="true"></span>
         <a target="_blank" href="https://medium.com/@_Obbap">Medium</a>
         <a target="_blank" href="https://dev.to/obbap">Dev.to</a>
         <a target="_blank" href="https://twitter.com/paschalobba">Twitter</a>
@@ -108,6 +110,27 @@ input {
 
 .footer-links a {
   margin:0 4px;
+}
+
+.footer .footer-talks {
+  margin-left: 0;
+  padding: 3px 10px;
+  border: 1px solid var(--link-color);
+  border-radius: 4px;
+  background-color: var(--link-color);
+  color: var(--app-background-color);
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+.footer-divider {
+  display: inline-block;
+  height: 1.2em;
+  margin: 0 8px;
+  border-left: 1px solid var(--footer-link-color);
+  vertical-align: middle;
 }
 
 a {
