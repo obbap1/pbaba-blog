@@ -1,9 +1,12 @@
 <template>
   <header class="header">
     <g-link to="/"><h1>📖 </h1></g-link>
-    <ClientOnly>
-      <ThemeToggle />
-    </ClientOnly>
+    <div class="header-right">
+      <g-link to="/talks/">Talks</g-link>
+      <ClientOnly>
+        <ThemeToggle />
+      </ClientOnly>
+    </div>
   </header>
 </template>
 
@@ -25,5 +28,10 @@ export default {
       color:inherit;
       border-bottom: none;
     }
+  }
+  .header-right {
+    display:flex;
+    align-items: center;
+    gap: 20px;
   }
 </style>
