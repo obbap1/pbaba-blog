@@ -148,11 +148,12 @@ Mar 26 17:53:15 raspberrypi wifi-server[445450]: 2024-03-26T17:53:15.274948Z DEB
 
 # Final Thoughts / References
 I should be able to use `wasm` as a common target and won't need to worry about architectures just incase i want to support more toolchains (i think). 
-- [Github repo](https://github.com/obbap1/wifi-server)
-- [Simplifying Debian Packaging for Rust: A Step-by-Step Guide for Rust Developers](https://medium.com/rust-programming-language/simplifying-debian-packaging-for-rust-a-step-by-step-guide-for-rust-developers-0457cdb3c81d)
-- [systemd](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
-- [how to create a systemd service in linux](https://www.shubhamdipt.com/blog/how-to-create-a-systemd-service-in-linux/)
-- [tower-http tracing](https://docs.rs/tower-http/0.5.2/tower_http/trace/index.html)
+
+1. [Github repo](https://github.com/obbap1/wifi-server)
+2. [Simplifying Debian Packaging for Rust: A Step-by-Step Guide for Rust Developers](https://medium.com/rust-programming-language/simplifying-debian-packaging-for-rust-a-step-by-step-guide-for-rust-developers-0457cdb3c81d)
+3. [systemd](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
+4. [how to create a systemd service in linux](https://www.shubhamdipt.com/blog/how-to-create-a-systemd-service-in-linux/)
+5. [tower-http tracing](https://docs.rs/tower-http/0.5.2/tower_http/trace/index.html)
 
 
 

@@ -38,7 +38,7 @@ export default {
         margin-top:12px;
         svg {
             &:hover {
-                color:rgb(32, 201, 151);
+                color:var(--footer-link-color);
                 cursor: pointer;
                 transition: .4s ease all;
             }
