@@ -147,8 +147,7 @@ When the error tolerance is zero, we observe that the q-digest values match the 
 ![50% error tolerance](https://res.cloudinary.com/pbaba/image/upload/v1772299597/Screenshot_2026-02-18_at_00.45.08_qqeg2x.png)
 
 ## References 
-[Medians and Beyond: New Aggregation Techniques for Sensor Networks](https://graphics.stanford.edu/courses/cs468-05-winter/Papers/Information_Aggregation/Suri_sensys04.pdf)
-
-[Probabilistic Data Structures and Algorithms for Big Data Applications](https://www.gakhov.com/books/pdsa.html)
+1. [Medians and Beyond: New Aggregation Techniques for Sensor Networks](https://graphics.stanford.edu/courses/cs468-05-winter/Papers/Information_Aggregation/Suri_sensys04.pdf)
+2. [Probabilistic Data Structures and Algorithms for Big Data Applications](https://www.gakhov.com/books/pdsa.html)
 
 <p id="fn-1"><small><sup>1</sup> In quest this is handled gracefully, if inputs exceed the bounds of the q-digest then they default to said bounds. Eg, if the q-digest for the age dataset gets an input of 0, this will be recorded as 1 as this is the minimum and if it gets another input of 512 this will be recorded as 8 as this is the maximum.</small></p>
